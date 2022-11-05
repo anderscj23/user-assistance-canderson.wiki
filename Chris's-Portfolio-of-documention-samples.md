@@ -4,7 +4,7 @@
 2. [My topic subtitle](#my-topic-subtitle)
 
 # What is the Calculator App?
-The calculator application is used for simple addition, subtraction multiplication and division. 
+The calculator application is used for simple addition, subtraction, multiplication and division. 
 
 # Simple addition in App
 Open the app on your mobile phone by clicking the app's icon. 
